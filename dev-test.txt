@@ -1,0 +1,19 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3340
+- Network:       http://172.27.112.1:3340
+✓ Ready in 3.0s
+
+ GET / 200 in 2.7s (next.js: 1069ms, application-code: 1608ms)
+ GET /login 200 in 330ms (next.js: 146ms, application-code: 185ms)
+ GET /dashboard 200 in 216ms (next.js: 138ms, application-code: 78ms)
+ GET /dashboard/check-in 200 in 352ms (next.js: 220ms, application-code: 132ms)
+ GET /dashboard/check-in 200 in 689ms (next.js: 394ms, application-code: 295ms)
+ GET /dashboard/check-in 200 in 541ms (next.js: 191ms, application-code: 350ms)
+ GET /dashboard/check-in 200 in 460ms (next.js: 283ms, application-code: 176ms)
+✓ Compiled in 929ms
+ GET /dashboard/check-in 200 in 487ms (next.js: 255ms, application-code: 231ms)
+✓ Compiled in 1134ms
+ GET /dashboard/check-in 200 in 1220ms (next.js: 377ms, application-code: 843ms)
+ GET /dashboard/check-in 200 in 654ms (next.js: 25ms, application-code: 629ms)
+✓ Compiled in 453ms
+ GET /dashboard/check-in 200 in 861ms (next.js: 669ms, application-code: 192ms)

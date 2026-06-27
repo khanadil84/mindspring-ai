@@ -1,0 +1,48 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3339
+- Network:       http://172.27.112.1:3339
+✓ Ready in 2.4s
+
+ GET / 200 in 3.7s (next.js: 1530ms, application-code: 2.2s)
+ GET /login 200 in 253ms (next.js: 145ms, application-code: 108ms)
+ GET /dashboard 200 in 326ms (next.js: 209ms, application-code: 116ms)
+✓ Compiled in 3.4s
+ GET /dashboard 200 in 614ms (next.js: 333ms, application-code: 281ms)
+ GET /dashboard 200 in 294ms (next.js: 176ms, application-code: 118ms)
+ GET /dashboard 200 in 455ms (next.js: 260ms, application-code: 195ms)
+ GET /dashboard/check-in 200 in 379ms (next.js: 203ms, application-code: 176ms)
+ GET /dashboard/history 200 in 271ms (next.js: 140ms, application-code: 132ms)
+ GET /dashboard 200 in 102ms (next.js: 18ms, application-code: 84ms)
+ GET / 200 in 269ms (next.js: 88ms, application-code: 181ms)
+✓ Compiled in 787ms
+ GET / 200 in 2.1s (next.js: 592ms, application-code: 1539ms)
+ GET / 200 in 1089ms (next.js: 74ms, application-code: 1015ms)
+ GET / 200 in 466ms (next.js: 28ms, application-code: 438ms)
+ GET / 200 in 428ms (next.js: 199ms, application-code: 230ms)
+ GET / 200 in 525ms (next.js: 238ms, application-code: 287ms)
+✓ Compiled in 2s
+ GET / 200 in 2.4s (next.js: 891ms, application-code: 1538ms)
+ GET / 200 in 1380ms (next.js: 18ms, application-code: 1361ms)
+ GET / 200 in 357ms (next.js: 26ms, application-code: 331ms)
+ GET / 200 in 375ms (next.js: 203ms, application-code: 172ms)
+ GET / 200 in 457ms (next.js: 187ms, application-code: 270ms)
+ GET / 200 in 250ms (next.js: 35ms, application-code: 215ms)
+○ Compiling /_error ...
+ GET / 500 in 9.7s (next.js: 8.8s, application-code: 870ms)
+ GET / 500 in 96ms (next.js: 45ms, application-code: 51ms)
+ GET / 500 in 120ms (next.js: 47ms, application-code: 73ms)
+ GET / 500 in 148ms (next.js: 108ms, application-code: 40ms)
+ GET / 500 in 92ms (next.js: 42ms, application-code: 49ms)
+✓ Compiled in 1196ms
+ GET / 200 in 4.4s (next.js: 621ms, application-code: 3.8s)
+ GET /login 200 in 884ms (next.js: 723ms, application-code: 161ms)
+ GET /dashboard 200 in 704ms (next.js: 483ms, application-code: 222ms)
+ GET /dashboard 200 in 299ms (next.js: 64ms, application-code: 234ms)
+ GET /dashboard 200 in 1869ms (next.js: 922ms, application-code: 947ms)
+ GET /dashboard 200 in 339ms (next.js: 188ms, application-code: 151ms)
+ GET /dashboard 200 in 355ms (next.js: 223ms, application-code: 132ms)
+ GET /dashboard/check-in 200 in 620ms (next.js: 362ms, application-code: 258ms)
+✓ Compiled in 192ms
+ GET /dashboard/check-in 200 in 718ms (next.js: 482ms, application-code: 236ms)
+✓ Compiled in 232ms
+ GET /dashboard/check-in 200 in 388ms (next.js: 199ms, application-code: 189ms)

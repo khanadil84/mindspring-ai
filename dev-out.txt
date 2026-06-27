@@ -1,0 +1,5 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3337
+- Network:       http://172.27.112.1:3337
+✓ Ready in 2.2s
+[?25h

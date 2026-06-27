@@ -1,0 +1,19 @@
+Analysis error: Error: Gemini API error: 403
+    at POST (src\app\api\analyze-journal\route.ts:46:13)
+  44 |
+  45 |     if (!response.ok) {
+> 46 |       throw new Error(`Gemini API error: ${response.status}`);
+     |             ^
+  47 |     }
+  48 |
+  49 |     const data = await response.json();
+[browser] Check-in error: Error: Analysis failed
+    at handleSubmit (src/app/dashboard/check-in/page.tsx:40:31)
+    at async handleSubmit (src/components/check-in/check-in-form.tsx:51:5)
+  38 |       });
+  39 |
+> 40 |       if (!response.ok) throw new Error("Analysis failed");
+     |                               ^
+  41 |
+  42 |       const result: JournalAnalysis = await response.json();
+  43 |       setAnalysis(result); (src/app/dashboard/check-in/page.tsx:48:15)

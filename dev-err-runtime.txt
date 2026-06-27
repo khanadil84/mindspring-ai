@@ -1,0 +1,78 @@
+[browser] Uncaught Error: ./src/components/check-in/check-in-form.tsx:166:23
+Expected '</', got 'with'
+  164 |               </>
+  165 |             ) : (
+> 166 |               Analyze with Gemini AI
+      |                       ^^^^
+  167 |             )}
+  168 |           </Button>
+  169 |         </CardContent>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/check-in/check-in-form.tsx [Client Component Browser]
+    ./src/app/dashboard/check-in/page.tsx [Client Component Browser]
+    ./src/app/dashboard/check-in/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/check-in/check-in-form.tsx [Client Component SSR]
+    ./src/app/dashboard/check-in/page.tsx [Client Component SSR]
+    ./src/app/dashboard/check-in/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/check-in/check-in-form.tsx:166:23)
+    at <unknown> (Error: (./src/components/check-in/check-in-form.tsx:166:23)
+[browser] Uncaught Error: ./src/components/check-in/check-in-form.tsx:166:23
+Expected '</', got 'with'
+  164 |               </>
+  165 |             ) : (
+> 166 |               Analyze with Gemini AI
+      |                       ^^^^
+  167 |             )}
+  168 |           </Button>
+  169 |         </CardContent>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/check-in/check-in-form.tsx [Client Component Browser]
+    ./src/app/dashboard/check-in/page.tsx [Client Component Browser]
+    ./src/app/dashboard/check-in/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/check-in/check-in-form.tsx [Client Component SSR]
+    ./src/app/dashboard/check-in/page.tsx [Client Component SSR]
+    ./src/app/dashboard/check-in/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/check-in/check-in-form.tsx:166:23)
+    at <unknown> (Error: (./src/components/check-in/check-in-form.tsx:166:23)
+[browser] Uncaught Error: ./src/components/check-in/check-in-form.tsx:166:23
+Expected '</', got 'with'
+  164 |               </>
+  165 |             ) : (
+> 166 |               Analyze with Gemini AI
+      |                       ^^^^
+  167 |             )}
+  168 |           </Button>
+  169 |         </CardContent>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/check-in/check-in-form.tsx [Client Component Browser]
+    ./src/app/dashboard/check-in/page.tsx [Client Component Browser]
+    ./src/app/dashboard/check-in/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/check-in/check-in-form.tsx [Client Component SSR]
+    ./src/app/dashboard/check-in/page.tsx [Client Component SSR]
+    ./src/app/dashboard/check-in/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/check-in/check-in-form.tsx:166:23)
+    at <unknown> (Error: (./src/components/check-in/check-in-form.tsx:166:23)
